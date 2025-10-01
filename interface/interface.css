@@ -1,0 +1,67 @@
+body{
+    color: hsl(240, 26%, 30%);
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: rgba(121, 121, 121, 0.453);
+}
+.quotes{
+    position: absolute;
+    width: 100px;
+    top: 120px;
+    left: 315px;
+}
+.text{
+    font-size: 2em;
+    position: absolute;
+    left: 200px;
+}
+.curve{
+    position: absolute;
+    top: 500px;
+    right: 750px;
+}
+.pattern-bg{
+    width:500px;
+    position: absolute;
+    left: 700px;
+}
+.gambar{
+    width: 400px;
+    position: relative;
+    left: 250px;
+    box-shadow: 5px 10px 20px #000;
+    border-radius: 10px;
+}
+.nama{
+    font-size: 20px;
+    font-weight: bold;
+    color: hsl(240, 38%, 20%);
+}
+.pangkat{
+    font-size: 20px;
+    font-weight: bold;
+    color: hsl(240, 61%, 77%);
+}
+button{
+    height: 40px;
+    width: 200px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+button:hover{
+    background: #5750b5;
+    border: solid #fff 1px;
+    transform: scale(1.05);
+    transition: 0.2s;
+    cursor: pointer;
+    color: #fff;
+}
